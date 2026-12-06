@@ -1,3 +1,3 @@
-https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt
+数据来源：https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt
 
 NOAA CPC 的 oni.ascii.txt 是纯文本格式，结构非常简洁。文件包含三列核心字段：YR（年份）、SEAS（重叠的3个月季节，如DJF、JFM）、ANOM（SST异常值，单位°C）。需要注意，ONI的每个值被标注在3个月季节的中心月份上，例如标注为“JFM”的值，实际代表的是1月（January）的异常，它对应的是12月—2月的滑动平均.
